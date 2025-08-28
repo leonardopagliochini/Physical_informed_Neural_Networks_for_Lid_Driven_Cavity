@@ -1,0 +1,3 @@
+/home/leo/naml/PINN-naml/dealii/stokes/build/CMakeFiles/main.dir
+/home/leo/naml/PINN-naml/dealii/stokes/build/CMakeFiles/edit_cache.dir
+/home/leo/naml/PINN-naml/dealii/stokes/build/CMakeFiles/rebuild_cache.dir
